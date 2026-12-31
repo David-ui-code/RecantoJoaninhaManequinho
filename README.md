@@ -4,7 +4,7 @@ Site do Recanto Joaninha & Manequinho, um residencial para idosos. O visual segu
 
 ## Situação atual
 
-Fase de escolha do visual. Há três protótipos navegáveis, cada um com página inicial e página Sobre nós. Depois da aprovação de um deles, a versão final vai para o `index.html`, que por enquanto só tem a estrutura básica.
+Fase de escolha do visual. Há três protótipos navegáveis, cada um com página inicial e página Sobre nós. Depois da aprovação de um deles, a versão final vai para o `index.html`, que por enquanto mostra os três protótipos para comparação.
 
 | Protótipo | Ideia |
 | --- | --- |
@@ -24,7 +24,7 @@ Fase de escolha do visual. Há três protótipos navegáveis, cada um com págin
 
 | Caminho | Para que serve |
 | --- | --- |
-| `index.html` | Página inicial do site (ainda sem conteúdo) |
+| `index.html` | Página inicial do site (por enquanto, com os três protótipos) |
 | `prototipos/prototipos-recanto.html` | Os três protótipos em um arquivo só, para teste |
 | `images/` | Imagens do site (ainda vazia) |
 | `videos/` | Vídeos do site (ainda vazia) |
@@ -41,6 +41,7 @@ Atualizado a cada `git push`, com o mais recente primeiro.
 
 ### 31/12/2026
 
+- `index.html` passa a mostrar os três protótipos, com o mesmo conteúdo de `prototipos/prototipos-recanto.html`.
 - Adicionados os três protótipos do site para teste, com páginas Sobre nós, versão para celular, animações ao rolar, parallax e botão de voltar ao início.
 - Criado este README, com a descrição do projeto e o histórico de mudanças.
 - `index.html` movido da pasta `videos/` para a raiz do projeto.
