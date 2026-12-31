@@ -21,10 +21,12 @@ Estes dados ainda aparecem no site entre colchetes ou como exemplo:
 | --- | --- |
 | `index.html` | O site: página inicial e Sobre nós, com as imagens dentro do arquivo |
 | `prototipos/tres-prototipos-recanto.html` | Os três protótipos da fase de escolha, guardados como referência |
-| `images/` | Imagens do site (ainda vazia) |
+| `guia-identidade-visual.pdf` | Guia de identidade visual: logo, joaninhas, cores, letras, desenhos e fotos |
+| `guia-identidade-visual.html` | O mesmo guia em versão editável |
+| `images/` | Logo, joaninhas, ilustrações e fotos de exemplo, com os créditos |
 | `videos/` | Vídeos do site (ainda vazia) |
 
-O Git não registra pastas vazias, então `images/` e `videos/` só aparecem no GitHub quando tiverem arquivos.
+O Git não registra pastas vazias, então `videos/` só aparece no GitHub quando tiver arquivos.
 
 ## Como abrir o site
 
@@ -36,6 +38,8 @@ Atualizado a cada `git push`, com o mais recente primeiro.
 
 ### 31/12/2026
 
+- Adicionadas na pasta `images/` a logo, as joaninhas sozinhas e juntas, as ilustrações do site e as fotos de exemplo.
+- Criado o guia de identidade visual, em PDF e HTML.
 - Versão 1.0: escolhido o protótipo 2, Livro Ilustrado, que passa a ser o site no `index.html`.
 - Correções no celular: joaninhas e casa centralizadas e inteiras, cartões de "Um dia no Recanto", placas de cuidados, passos da visita, rodapés e emendas entre as seções.
 - Arquivo dos três protótipos renomeado para `prototipos/tres-prototipos-recanto.html`.
