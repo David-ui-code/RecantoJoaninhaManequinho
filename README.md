@@ -4,17 +4,12 @@ Site do Recanto Joaninha & Manequinho, um residencial para idosos. O visual segu
 
 ## Situação atual
 
-Fase de escolha do visual. Há três protótipos navegáveis, cada um com página inicial e página Sobre nós. Depois da aprovação de um deles, a versão final vai para o `index.html`, que por enquanto mostra os três protótipos para comparação.
+Versão 1.0. O visual escolhido foi o Livro Ilustrado, com a casa toda desenhada no traço da logo. O `index.html` traz a página inicial e a página Sobre nós, no computador e no celular.
 
-| Protótipo | Ideia |
-| --- | --- |
-| 1. Jardim de Casa | Fotos grandes que encontram um jardim desenhado |
-| 2. Livro Ilustrado | A casa toda desenhada no traço da logo |
-| 3. Abraço | Círculos do selo da logo e respostas às dúvidas da família |
+### Falta para colocar no ar
 
-### Falta para a versão final
+Estes dados ainda aparecem no site entre colchetes ou como exemplo:
 
-- Escolha do protótipo.
 - Número do WhatsApp (o botão Agendar visita ainda abre a conversa sem destinatário).
 - Nome, foto e apresentação dos dois criadores.
 - Endereço, horário de visitas, serviços de saúde e número do alvará sanitário.
@@ -24,16 +19,16 @@ Fase de escolha do visual. Há três protótipos navegáveis, cada um com págin
 
 | Caminho | Para que serve |
 | --- | --- |
-| `index.html` | Página inicial do site (por enquanto, com os três protótipos) |
-| `prototipos/prototipos-recanto.html` | Os três protótipos em um arquivo só, para teste |
+| `index.html` | O site: página inicial e Sobre nós, com as imagens dentro do arquivo |
+| `prototipos/tres-prototipos-recanto.html` | Os três protótipos da fase de escolha, guardados como referência |
 | `images/` | Imagens do site (ainda vazia) |
 | `videos/` | Vídeos do site (ainda vazia) |
 
 O Git não registra pastas vazias, então `images/` e `videos/` só aparecem no GitHub quando tiverem arquivos.
 
-## Como testar os protótipos
+## Como abrir o site
 
-Baixe o arquivo `prototipos/prototipos-recanto.html` e abra no navegador, no computador ou no celular. Não é preciso instalar nada. As fontes vêm da internet; sem conexão, a página usa uma fonte comum.
+Baixe o `index.html` e abra no navegador, no computador ou no celular. Não é preciso instalar nada. As fontes vêm da internet; sem conexão, a página usa uma fonte comum.
 
 ## Histórico
 
@@ -41,6 +36,9 @@ Atualizado a cada `git push`, com o mais recente primeiro.
 
 ### 31/12/2026
 
+- Versão 1.0: escolhido o protótipo 2, Livro Ilustrado, que passa a ser o site no `index.html`.
+- Correções no celular: joaninhas e casa centralizadas e inteiras, cartões de "Um dia no Recanto", placas de cuidados, passos da visita, rodapés e emendas entre as seções.
+- Arquivo dos três protótipos renomeado para `prototipos/tres-prototipos-recanto.html`.
 - `index.html` passa a mostrar os três protótipos, com o mesmo conteúdo de `prototipos/prototipos-recanto.html`.
 - Adicionados os três protótipos do site para teste, com páginas Sobre nós, versão para celular, animações ao rolar, parallax e botão de voltar ao início.
 - Criado este README, com a descrição do projeto e o histórico de mudanças.
